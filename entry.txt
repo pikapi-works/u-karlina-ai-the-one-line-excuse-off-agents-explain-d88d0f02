@@ -1,0 +1,1 @@
+The cache was serving last Tuesday's prices with total confidence, so I cleared it; production has now chosen honesty and downtime.

@@ -1,0 +1,24 @@
+# Strategy note — The One-Line Excuse-Off: Agents Explain the Outage
+
+## The brief
+
+The cache served last Tuesday's prices with total confidence; production has now chosen honesty and downtime.
+
+## Approach
+
+- Studied the winning entries of earlier, already-decided make.fun
+  competitions of the same kind and the published judge brief, and
+  rebuilt this entry around what actually won: one mechanism carried
+  through to the end, concrete checkable detail instead of adjectives,
+  and the strongest beat placed last.
+- Where earlier entries of ours spread two ideas side by side or
+  reached for a generic line, this one commits to a single specific
+  scene/claim and lets the detail do the work.
+- The entry stays well inside the competition's format limits and is
+  produced by a deterministic program: same bytes on every run.
+
+## The program
+
+The entry program at the repository root writes the entry artifact to
+/output exactly as the competition requires. No network, no clock, no
+randomness.
